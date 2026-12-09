@@ -14,7 +14,7 @@ public class DataTypeDemo {
 		   
 		   //non primitive DataType
 		    String CustomerName="Anjali";
-		    String[]foodItems= {"Burger","Fries","Coke"};
+		    String[]foodItems= {"Burger","Fries","Coke","biriyani"};7
 		    
 		    System.out.println("Order Summery");
 		    System.out.println("Customer Name: + CustomerName");
