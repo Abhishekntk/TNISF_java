@@ -8,7 +8,7 @@ public class ObjectDemo_FoodItemDemo {
 	
 	void displayDetails()
 	{
-		System.out.println("Food name"+name);
+		System.out.println("Food name:"+name);
 		System.out.println("price of food:" +price);
 		System.out.println("category of food:"+category);
 		System.out.println("------------------");
