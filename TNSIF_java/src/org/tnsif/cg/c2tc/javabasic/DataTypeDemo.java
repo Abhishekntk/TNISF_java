@@ -1,4 +1,4 @@
-package org.tnsif.cg.c2tc.basicp;
+package org.tnsif.cg.c2tc.javabasic;
 // food delivery
 public class DataTypeDemo {
 	public static void main(String[] args) {
