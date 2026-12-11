@@ -10,7 +10,7 @@ class InsuredPatient extends Patient
 	
 	void showfee()
 	{
-		System.out.println("fee eith insurence :"+consultationFee);
+		System.out.println("fee with insurence :"+consultationFee);
 		System.out.println("Normal fee: "+super.consultationFee);
 	}
 }
