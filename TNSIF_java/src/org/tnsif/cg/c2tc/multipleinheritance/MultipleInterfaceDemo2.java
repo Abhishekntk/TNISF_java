@@ -1,41 +1,38 @@
 package org.tnsif.cg.c2tc.multipleinheritance;
 
-interface BankAccount
+interface BankAccount7
 {
 	default void transactionDetails()
 	{
 		System.out.println("Bank Account Details");
 	}
 }
-interface UPIPayment
+interface UPIPayment7
 {
 	default void transactionDetails()
 	{
 		System.out.println("UPI Payment Details");
 	}
 }
-class PhonePee implements BankAccount,UPIPayment
+class PhonePe implements BankAccount7,UPIPayment7
 {
 
 	@Override
 	public void transactionDetails() {
 		System.out.println("PhonePee Transaction Details");
 		
-		BankAccount.super.transactionDetails();
-		UPIPayment.super.transactionDetails();
+		BankAccount7.super.transactionDetails();
+		UPIPayment7.super.transactionDetails();
 	}
 	
 }
 
-
-
-
-public class MultipleInheritanceDemo2 {
+public class MultipleInterfaceDemo2 {
 
 	public static void main(String[] args) {
 		
 
-		PhonePee pee=new PhonePee();
+		PhonePe pee=new PhonePe();
 		pee.transactionDetails();
 
 

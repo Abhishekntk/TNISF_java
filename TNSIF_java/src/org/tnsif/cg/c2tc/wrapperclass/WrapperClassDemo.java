@@ -21,8 +21,6 @@ public class WrapperClassDemo {
 	        System.out.println("Total Amount: ₹" + totalAmount);
 	    }
 	
-
-
 	}
 
 
