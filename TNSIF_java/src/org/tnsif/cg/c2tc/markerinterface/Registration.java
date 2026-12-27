@@ -1,4 +1,4 @@
-package org.tnsif.cg.ct2c.markerinterface;
+package org.tnsif.cg.c2tc.markerinterface;
 
 //Marker Interface
 public interface Registration {
