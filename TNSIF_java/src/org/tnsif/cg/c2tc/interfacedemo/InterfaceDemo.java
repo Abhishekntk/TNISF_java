@@ -1,4 +1,4 @@
-package org.tnsig.cg.c2tc.interfacedemo;
+package org.tnsif.cg.c2tc.interfacedemo;
 
 public class InterfaceDemo {
 
