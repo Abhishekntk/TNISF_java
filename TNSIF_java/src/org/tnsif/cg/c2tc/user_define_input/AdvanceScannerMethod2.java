@@ -29,7 +29,5 @@ public class AdvanceScannerMethod2 {
 		}
        scan.close();
 	}
-
-
 	}
 

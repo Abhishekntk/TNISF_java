@@ -1,4 +1,4 @@
-package collectionsdemo;
+package org.tnsif.cg.c2tccollectionsdemo;
 
 import java.util.ArrayList;
 import java.util.Collections;
