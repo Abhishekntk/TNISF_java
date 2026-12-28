@@ -1,4 +1,4 @@
-package org.tnsif.cg.c2tccollectionsdemo;
+package org.tnsif.cg.c2tc.collectionsdemo;
 
 import java.util.LinkedList;
 import java.util.List;
